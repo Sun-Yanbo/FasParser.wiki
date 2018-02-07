@@ -1,0 +1,3 @@
+For installing the FasParser software, please download the latest setup program (i.e. **FasParserX.X_setup.exe** ) from [Github link](https://github.com/Sun-Yanbo/FasParser) to your disk, and then **double click** it to install the whole package. It is always normal using the default installation parameters (clicking the **Next** button).
+
+![image](https://github.com/Sun-Yanbo/FasParser/blob/master/Figures/Install.jpg)

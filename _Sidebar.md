@@ -4,7 +4,6 @@
 * [Running FasParser](Running-FasParser)
     * [How to select multiple FASTA files](Select-multiple-files)
 * [Output of FasParser](Output-of-FasParser)
-    * [Where is output](Output-of-FasParser-location)
     * [How to view output](Output-of-FasParser-view)
 * [Construct alignments](Construct-alignments)
     * [DNA-based alignments](DNA-based-alignments)

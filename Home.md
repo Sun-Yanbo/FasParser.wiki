@@ -1,6 +1,6 @@
 ## Welcome to the FasParser wiki!
 
-To achieve an objective of simplifying many common tasks in sequence manipulation for biologists, I provide a new software package named ‘FasParser’. It is designed with a user-friendly GUI and a batch processing mode, which allows users to handle multiple sequence files in a simple way. Presently (v2.0+; download the latest version [here](https://raw.githubusercontent.com/Sun-Yanbo/FasParser/master/FasParser2.3.0_setup.exe)), the main functions of FasParser involve:
+To achieve an objective of simplifying many common tasks in sequence manipulation for biologists, I provide a new software package named ‘FasParser’. It is designed with a user-friendly GUI and a batch processing mode, which allows users to handle multiple sequence files in a simple way. Presently (v2.0+; download the latest version [here](https://raw.githubusercontent.com/Sun-Yanbo/FasParser/master/FasParser2.3.0_setup.exe) or [Baidu link](https://pan.baidu.com/s/1bqd4ir9)), the main functions of FasParser involve:
 1. batch performing alignment construction with **Muscle** (Edgar, 2004), **Mafft** (Katoh, et al., 2002), or **Prank** (Loytynoja and Goldman, 2005);
 1. alignment trimming on poorly-aligned regions;
 1. alignment format conversion between FASTA and either PHYLIP, PAML, or NEXUS;

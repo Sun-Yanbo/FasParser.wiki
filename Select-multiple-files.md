@@ -2,6 +2,5 @@ There are 3 different ways to select multiple files: a) through the “Upload”
 
 ![image](https://github.com/Sun-Yanbo/FasParser/blob/master/Figures/Selecte_files.gif)
 
-![image](https://github.com/Sun-Yanbo/FasParser/blob/master/Figures/Drag_file.gif)
 
 ![image](https://github.com/Sun-Yanbo/FasParser/blob/master/Figures/folder_drag_function.gif)

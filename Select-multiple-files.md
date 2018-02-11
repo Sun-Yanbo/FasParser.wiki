@@ -1,5 +1,5 @@
 There are 3 different ways to select multiple files: 
-1. through the “Upload” button; 
+1. through the “Open” button; 
 2. drag the files into the checking list box; 
 3. drag a folder which contains sequence files into the checking list box. 
 
